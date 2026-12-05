@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="CHILLEST — Minecraft Bedrock community.">
+  <title>CHILLEST — Minecraft Bedrock Clan</title>
+  <style>
+    :root{--bg:#080b14;--panel:#101727;--line:rgba(148,163,184,.16);--blue:#55a8ff;--text:#f4f7fb;--muted:#9aa9bd}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#16345b 0,transparent 42%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,11,20,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:.2em;font-size:19px}.brand span{color:var(--blue)}
+    .links{display:flex;gap:26px;color:var(--muted);font-size:13px}.links a:hover{color:white}
+    .hero{min-height:590px;display:grid;place-items:center;text-align:center;padding:90px 0 80px;position:relative;overflow:hidden}
+    .orb{position:absolute;width:420px;height:420px;border-radius:50%;background:#1676d8;filter:blur(130px);opacity:.17;pointer-events:none}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;border:1px solid rgba(85,168,255,.35);color:#a9d4ff;border-radius:99px;padding:8px 14px;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+    .dot{width:7px;height:7px;border-radius:50%;background:#55a8ff;box-shadow:0 0 14px #55a8ff}
+    h1{font-size:clamp(58px,12vw,118px);line-height:.95;letter-spacing:.08em;margin:27px 0 18px;font-weight:950;text-shadow:0 0 45px #328de544}
+    .sub{color:var(--muted);font-size:clamp(14px,2vw,17px);max-width:570px;line-height:1.8;margin:0 auto 30px}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{padding:13px 21px;border-radius:10px;font-weight:750;font-size:13px;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--blue);color:#06101d;border-color:var(--blue)}.btn:hover{transform:translateY(-3px)}
+    section{padding:76px 0}.section-tag{color:var(--blue);font-size:11px;letter-spacing:.2em;font-weight:800;text-transform:uppercase}.section-title{font-size:clamp(28px,5vw,42px);margin:12px 0;color:white}.section-desc{color:var(--muted);line-height:1.8;max-width:620px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:30px}.card{background:linear-gradient(145deg,rgba(20,32,52,.9),rgba(13,19,32,.92));border:1px solid var(--line);border-radius:17px;padding:24px;position:relative;overflow:hidden}.card:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--blue);opacity:.8}
+    .role{color:var(--blue);font-size:10px;font-weight:850;letter-spacing:.17em}.member-group{margin-top:34px}.member-group h3{font-size:15px;letter-spacing:.12em;color:#b8dcff;text-transform:uppercase}.name{font-size:25px;font-weight:850;margin:9px 0 5px}.meta{font-size:12px;color:var(--muted)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}.stat{padding:23px 12px;text-align:center;background:#0d1422;border:1px solid var(--line);border-radius:14px}.stat strong{display:block;font-size:25px;color:#b8dcff}.stat span{font-size:10px;color:var(--muted);letter-spacing:.13em}
+    .join{background:linear-gradient(120deg,#102744,#0d1525);border:1px solid rgba(85,168,255,.25);border-radius:20px;padding:34px;text-align:center}.join p{color:var(--muted);line-height:1.7}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:#718198;font-size:11px;letter-spacing:.08em}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:650px){.links{gap:13px;font-size:11px}.brand{font-size:16px}.grid{grid-template-columns:1fr}.stats{gap:8px}.stat strong{font-size:20px}.hero{min-height:540px}.join{padding:26px 18px}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">CHILLEST<span>.</span></a>
+  <div class="links"><a href="#about">ABOUT</a><a href="#leaders">LEADERS</a><a href="#join">JOIN</a></div>
+</nav></header>
+<main>
+  <section class="hero" id="home"><div class="orb"></div><div class="wrap">
+    <div class="eyebrow"><i class="dot"></i> MINECRAFT BEDROCK COMMUNITY</div>
+    <h1>CHILLEST</h1>
+    <p class="sub">One community. One identity. Built by players, strengthened by loyalty. Welcome to the official CHILLEST clan website.</p>
+    <div class="actions"><a class="btn primary" href="#leaders">MEET THE LEADERS</a><a class="btn" href="#about">EXPLORE CLAN</a></div>
+  </div></section>
+  <section id="about"><div class="wrap">
+    <div class="section-tag">01 / WHO WE ARE</div><h2 class="section-title">More than just a clan.</h2>
+    <p class="section-desc">CHILLEST adalah komunitas Minecraft Bedrock yang dibangun atas kebersamaan, teamwork, dan semangat kompetitif. Website ini menjadi pusat informasi resmi clan.</p>
+    <div class="stats"><div class="stat"><strong>2026</strong><span>ESTABLISHED</span></div><div class="stat"><strong>MCBE</strong><span>PLATFORM</span></div><div class="stat"><strong>∞</strong><span>TEAM SPIRIT</span></div></div>
+  </div></section>
+  <section id="leaders"><div class="wrap">
+    <div class="section-tag">02 / LEADERSHIP & ROSTER</div><h2 class="section-title">The people behind CHILLEST.</h2>
+    <p class="section-desc">Kenali para pemimpin dan anggota resmi komunitas CHILLEST.</p>
+
+    <div class="member-group"><h3>Leadership</h3><div class="grid">
+      <article class="card"><div class="role">FOUNDER · DESKTOP</div><div class="name">Zelvion11</div><div class="meta">Founder · CHILLEST</div></article>
+      <article class="card"><div class="role">CO-FOUNDER · DESKTOP</div><div class="name">Ryu5246</div><div class="meta">Co-Founder · CHILLEST</div></article>
+    </div></div>
+
+    <div class="member-group"><h3>Desktop</h3><div class="grid">
+      <article class="card"><div class="role">MEMBER · DESKTOP</div><div class="name">KyooraaspStarz</div><div class="meta">Platform: Desktop</div></article>
+      <article class="card"><div class="role">MEMBER · DESKTOP</div><div class="name">Z1xrly</div><div class="meta">Platform: Desktop</div></article>
+      <article class="card"><div class="role">MEMBER · DESKTOP</div><div class="name">Sho Dosta</div><div class="meta">Platform: Desktop</div></article>
+      <article class="card"><div class="role">MEMBER · DESKTOP</div><div class="name">DrStudent</div><div class="meta">Platform: Desktop</div></article>
+      <article class="card"><div class="role">MEMBER · DESKTOP</div><div class="name">Akusygmahiru</div><div class="meta">Platform: Desktop</div></article>
+      <article class="card"><div class="role">MEMBER · DESKTOP</div><div class="name">TendedRose</div><div class="meta">Platform: Desktop</div></article>
+      <article class="card"><div class="role">MEMBER · DESKTOP</div><div class="name">KencrotmanyV4</div><div class="meta">Platform: Desktop</div></article>
+      <article class="card"><div class="role">MEMBER · DESKTOP</div><div class="name">Susuituenak</div><div class="meta">Platform: Desktop</div></article>
+    </div></div>
+
+    <div class="member-group"><h3>OTG</h3><div class="grid">
+      <article class="card"><div class="role">MEMBER · OTG</div><div class="name">Aquino5515</div><div class="meta">Platform: OTG</div></article>
+      <article class="card"><div class="role">MEMBER · OTG</div><div class="name">B1zzly</div><div class="meta">Platform: OTG</div></article>
+      <article class="card"><div class="role">MEMBER · OTG</div><div class="name">Raddcrzd</div><div class="meta">Platform: OTG</div></article>
+      <article class="card"><div class="role">MEMBER · OTG</div><div class="name">Naufal</div><div class="meta">Platform: OTG</div></article>
+      <article class="card"><div class="role">MEMBER · OTG</div><div class="name">KiuraXyz</div><div class="meta">Platform: OTG</div></article>
+      <article class="card"><div class="role">MEMBER · OTG</div><div class="name">KellBachira</div><div class="meta">Platform: OTG</div></article>
+      <article class="card"><div class="role">MEMBER · OTG</div><div class="name">Nzrxbeng</div><div class="meta">Platform: OTG</div></article>
+      <article class="card"><div class="role">MEMBER · OTG</div><div class="name">Unthrust</div><div class="meta">Platform: OTG</div></article>
+      <article class="card"><div class="role">MEMBER · OTG</div><div class="name">VolgaverLol</div><div class="meta">Platform: OTG</div></article>
+      <article class="card"><div class="role">MEMBER · OTG</div><div class="name">ZennnArthur1</div><div class="meta">Platform: OTG</div></article>
+    </div></div>
+
+    <div class="member-group"><h3>Console</h3><div class="grid">
+      <article class="card"><div class="role">MEMBER · CONSOLE</div><div class="name">Beridge</div><div class="meta">Platform: Console</div></article>
+    </div></div>
+
+    <div class="member-group"><h3>Touch</h3><div class="grid">
+      <article class="card"><div class="role">MEMBER · TOUCH</div><div class="name">Azazel</div><div class="meta">Platform: Touch</div></article>
+      <article class="card"><div class="role">MEMBER · TOUCH</div><div class="name">Mieayam2003</div><div class="meta">Platform: Touch</div></article>
+      <article class="card"><div class="role">MEMBER · TOUCH</div><div class="name">Scorpionfireal</div><div class="meta">Platform: Touch</div></article>
+    </div></div>
+  </div></section>
+  <section id="join"><div class="wrap"><div class="join">
+    <div class="section-tag">03 / BECOME PART OF US</div><h2 class="section-title">Ready to join CHILLEST?</h2>
+    <p>Hubungi pengurus clan untuk informasi recruitment dan persyaratan bergabung.</p>
+    <a class="btn primary" href="https://wa.me/6281266503659" target="_blank" rel="noopener">CONTACT THE LEADER ON WHATSAPP</a>
+  </div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 CHILLEST CLAN</span><span>MINECRAFT BEDROCK COMMUNITY</span></div></footer>
+</body></html>
